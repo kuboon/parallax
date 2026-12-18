@@ -38,7 +38,10 @@ export async function renderPage(props: LayoutProps): Promise<string> {
     <html lang="ja">
       <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
+        />
         <title>{props.title}</title>
         {props.description
           ? <meta name="description" content={props.description} />
